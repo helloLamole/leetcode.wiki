@@ -52,6 +52,127 @@ Reverse a LinkedList (easy)<br>
 Reverse a Sub-list (medium)<br>
 Reverse every K-element Sub-list (medium)<br>
 
+### 7. Pattern: Tree Breadth First Search，树上的BFS
+### 经典题目：
+Binary Tree Level Order Traversal (easy)<br>
+Reverse Level Order Traversal (easy)<br>
+Zigzag Traversal (medium)<br>
+Level Averages in a Binary Tree (easy)<br>
+Minimum Depth of a Binary Tree (easy)<br>
+Level Order Successor (easy)<br>
+Connect Level Order Siblings (medium)<br>
+
+### 8. Pattern: Tree Depth First Search，树上的DFS
+### 经典题目：
+Binary Tree Path Sum (easy)<br>
+All Paths for a Sum (medium)<br>
+Sum of Path Numbers (medium)<br>
+Path With Given Sequence (medium)<br>
+Count Paths for a Sum (medium)<br>
+
+### 9. Pattern: Two Heaps，双堆类型
+### 经典题目：
+Find the Median of a Number Stream (medium)<br>
+Sliding Window Median (hard)<br>
+Maximize Capital (hard)<br>
+
+### 10. Pattern: Subsets，子集类型，一般都是使用多重DFS
+### 经典题目：
+Subsets (easy)
+Subsets With Duplicates (easy)<br>
+Permutations (medium)<br>
+String Permutations by changing case (medium)<br>
+Balanced Parentheses (hard)<br>
+Unique Generalized Abbreviations (hard)<br>
+
+### 11. Pattern: Modified Binary Search，改造过的二分
+### 经典题目：
+Order-agnostic Binary Search (easy)<br>
+Ceiling of a Number (medium)<br>
+Next Letter (medium)<br>
+Number Range (medium)<br>
+Search in a Sorted Infinite Array (medium)<br>
+Minimum Difference Element (medium)<br>
+Bitonic Array Maximum (easy)<br>
+
+### 12. Pattern: Top ‘K’ Elements，前K个系列
+### 经典题目：
+Top ‘K’ Numbers (easy)<br>
+Kth Smallest Number (easy)<br>
+‘K’ Closest Points to the Origin (easy)<br>
+Connect Ropes (easy)<br>
+Top ‘K’ Frequent Numbers (medium)<br>
+Frequency Sort (medium)<br>
+Kth Largest Number in a Stream (medium)<br>
+‘K’ Closest Numbers (medium)<br>
+Maximum Distinct Elements (medium)<br>
+Sum of Elements (medium)<br>
+Rearrange String (hard)<br>
+
+### 13. Pattern: K-way merge，多路归并
+### 经典题目：
+Merge K Sorted Lists (medium)<br>
+Kth Smallest Number in M Sorted Lists (Medium)<br>
+Kth Smallest Number in a Sorted Matrix (Hard)<br>
+Smallest Number Range (Hard)<br>
+
+### 14. Pattern: 0/1 Knapsack (Dynamic Programming)，0/1背包类型
+### 经典题目：
+0/1 Knapsack (medium)<br>
+Equal Subset Sum Partition (medium)<br>
+Subset Sum (medium)<br>
+Minimum Subset Sum Difference (hard)<br>
+
+### 15. Pattern: Topological Sort (Graph)，拓扑排序类型
+### 经典题目：
+Topological Sort (medium)<br>
+Tasks Scheduling (medium)<br>
+Tasks Scheduling Order (medium)<br>
+All Tasks Scheduling Orders (hard)<br>
+Alien Dictionary (hard)<br>
+
+## 动态规划
+### 1. 0/1 Knapsack, 0/1背包，6个题
+0/1 Knapsack，0/1背包问题<br>
+Equal Subset Sum Partition，相等子集划分问题<br>
+Subset Sum，子集和问题<br>
+Minimum Subset Sum Difference，子集和的最小差问题<br>
+Count of Subset Sum，相等子集和的个数问题<br>
+Target Sum，寻找目标和的问题<br>
+### 2. Unbounded Knapsack，无限背包，5个题
+Unbounded Knapsack，无限背包<br>
+Rod Cutting，切钢条问题<br>
+Coin Change，换硬币问题<br>
+Minimum Coin Change，凑齐每个数需要的最少硬币问题<br>
+Maximum Ribbon Cut，丝带的最大值切法<br>
+### 3. Fibonacci Numbers，斐波那契数列，6个题
+Fibonacci numbers，斐波那契数列问题<br>
+Staircase，爬楼梯问题<br>
+Number factors，分解因子问题<br>
+Minimum jumps to reach the end，蛙跳最小步数问题<br>
+Minimum jumps with fee，蛙跳带有代价的问题<br>
+House thief，偷房子问题<br>
+### 4. Palindromic Subsequence，回文子系列，5个题
+Longest Palindromic Subsequence，最长回文子序列<br>
+Longest Palindromic Substring，最长回文子字符串<br>
+Count of Palindromic Substrings，最长子字符串的个数问题<br>
+Minimum Deletions in a String to make it a Palindrome，怎么删掉最少字符构成回文<br>
+Palindromic Partitioning，怎么分配字符，形成回文<br>
+### 5. Longest Common Substring，最长子字符串系列，13个题
+Longest Common Substring，最长相同子串<br>
+Longest Common Subsequence，最长相同子序列<br>
+Minimum Deletions & Insertions to Transform a String into another，字符串变换<br>
+Longest Increasing Subsequence，最长上升子序列<br>
+Maximum Sum Increasing Subsequence，最长上升子序列和<br>
+Shortest Common Super-sequence，最短超级子序列<br>
+Minimum Deletions to Make a Sequence Sorted，最少删除变换出子序列<br>
+Longest Repeating Subsequence，最长重复子序列<br>
+Subsequence Pattern Matching，子序列匹配<br>
+Longest Bitonic Subsequence，最长字节子序列<br>
+Longest Alternating Subsequence，最长交差变换子序列<br>
+Edit Distance，编辑距离<br>
+Strings Interleaving，交织字符串<br>
+
 
 ## 更新频率每天三题，每半个月更新一次题目主题
 |日期|类型|题目|是否完成|
