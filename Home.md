@@ -5,7 +5,7 @@
 
 ### 1. Pattern: Sliding window，滑动窗口类型
 ### 经典题目：
-Maximum Sum Subarray of Size K (easy)<br>
+[Maximum Sum Subarray of Size K](https://leetcode-cn.com/problems/maximum-size-subarray-sum-equals-k/)(easy)<br>
 Smallest Subarray with a given sum (easy)<br>
 Longest Substring with K Distinct Characters (medium)<br>
 Fruits into Baskets (medium)<br>
@@ -210,3 +210,5 @@ class Solution {
     }
 }
 ```
+### 滑动窗口
+[和等于 k 的最长子数组长度](https://leetcode-cn.com/problems/maximum-size-subarray-sum-equals-k/)
