@@ -174,30 +174,39 @@ Edit Distance，编辑距离<br>
 Strings Interleaving，交织字符串<br>
 
 
-## 更新频率每天三题，每半个月更新一次题目主题
-### 第一周
-|日期|类型|题目|是否完成|
-|:-:|:-:|:-:|:-:|
-|2020-11-03|滑动窗口|||
-|2020-11-03|双指针|||
-|2020-11-04|滑动窗口|||
-|2020-11-04|双指针|||
-|2020-11-05|滑动窗口|||
-|2020-11-05|双指针|||
-|2020-11-06|滑动窗口|||
-|2020-11-06|双指针|||
-|2020-11-07|滑动窗口|||
-|2020-11-07|双指针|||
-|2020-11-08|滑动窗口|||
-|2020-11-08|双指针|||
-|2020-11-09|滑动窗口|||
-|2020-11-09|双指针|||
-
-|日期|类型|题目|是否完成|
-|:-:|:-:|:-:|:-:|
-|2020-11-06|滑动窗口|||
-|2020-11-07|滑动窗口|||
-|2020-11-08|滑动窗口|||
-|2020-11-09|滑动窗口|||
-|2020-11-10|滑动窗口|||
-|2020-11-11|滑动窗口|||
+# 第一周
+## 11.03
+### 每日一题
+[有效的山脉数组](https://leetcode-cn.com/problems/valid-mountain-array/)
+```java
+class Solution {
+    public boolean validMountainArray(int[] A) {
+        if (A.length == 0) {
+            return false;
+        }
+        boolean asc = true;
+        int n = A.length;
+        int last = A[0];
+        for (int i = 1; i < n; i++) {
+            if (A[i] > last && asc) {
+                last = A[i];
+            } else {
+                if (last == A[i]) {
+                    return false;
+                } else if (last > A[i]) {
+                    if (i==1) {
+                        return false;
+                    }
+                    if (asc) {
+                        asc = !asc;
+                    } 
+                    last = A[i];
+                } else {
+                    return false;
+                }
+            }
+        }
+        return !asc;
+    }
+}
+```
