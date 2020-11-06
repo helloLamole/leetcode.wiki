@@ -277,3 +277,56 @@ class Solution {
     }
 }
 ```
+## 11.03
+### 每日一题
+[根据数字二进制下 1 的数目排序](https://leetcode-cn.com/problems/sort-integers-by-the-number-of-1-bits/)
+```java
+class Solution {
+    public int[] sortByBits(int[] arr) {
+        quickSort(arr, 0, arr.length - 1);
+        return arr;
+    }
+
+    public void quickSort(int[] arr, int left, int right) {
+        if (left >= right || left >= arr.length || right < 0) {
+            return;
+        }
+        int temp = arr[left];
+        int begin = left;
+        int end = right;
+        while (left < right) {
+            while (left < right && compare(arr[right], temp)) {
+                right--;
+            }
+            arr[left] = arr[right];
+            while (left < right && compare(temp, arr[left])) {
+                left++;
+            }
+            arr[right] = arr[left];
+        }
+        arr[left]=temp;
+        quickSort(arr, begin, left - 1);
+        quickSort(arr, left + 1, end);
+    }
+
+    private boolean compare(int o1, int o2) {
+        return getOneSum(o1) > getOneSum(o2) ? true : getOneSum(o1) < getOneSum(o2) ? false : o1 >= o2;
+    }
+    private int getOneSum(int o) {
+        int i = 0;
+        int c = o;
+        while (c > 0) {
+            i = helper(c, i);
+            c = c / 2;
+        }
+        return i;
+    }
+    private int helper(int o, int current) {
+        int c  = current;
+        if (o % 2 == 1) {
+            c++;
+        }
+        return c;
+    }
+}
+```
