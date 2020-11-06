@@ -7,7 +7,7 @@
 ### 经典题目：
 [Maximum Sum Subarray of Size K](https://leetcode-cn.com/problems/maximum-size-subarray-sum-equals-k/)(easy)<br>
 Smallest Subarray with a given sum (easy)<br>
-Longest Substring with K Distinct Characters (medium)<br>
+[Longest Substring with K Distinct Characters](https://leetcode-cn.com/problems/longest-substring-with-at-most-k-distinct-characters/)
 Fruits into Baskets (medium)<br>
 No-repeat Substring (hard)<br>
 Longest Substring with Same Letters after Replacement (hard)<br>
@@ -330,3 +330,14 @@ class Solution {
     }
 }
 ```
+### 滑动窗口
+[Longest Substring with K Distinct Characters](https://leetcode-cn.com/problems/longest-substring-with-at-most-k-distinct-characters/)
+
+### 双指针类型
+
+
+
+
+###每日一题
+### 滑动窗口
+### 双指针类型
