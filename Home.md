@@ -237,7 +237,7 @@ class Solution {
     }
 }
 ```
-### 滑动窗口
+### 双指针类型
 [三数之和](https://leetcode-cn.com/problems/3sum/)
 ```java
 class Solution {
